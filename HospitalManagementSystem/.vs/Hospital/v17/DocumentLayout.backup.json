@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mustafa Noman\\Desktop\\HospitalManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45B50357-1042-4512-881C-6F0B7404A5F6}|Hospital.Web.csproj|c:\\users\\mustafa noman\\desktop\\hospitalmanagementsystem\\areas\\admin\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45B50357-1042-4512-881C-6F0B7404A5F6}|Hospital.Web.csproj|solutionrelative:areas\\admin\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B50357-1042-4512-881C-6F0B7404A5F6}|Hospital.Web.csproj|c:\\users\\mustafa noman\\desktop\\hospitalmanagementsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45B50357-1042-4512-881C-6F0B7404A5F6}|Hospital.Web.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B50357-1042-4512-881C-6F0B7404A5F6}|Hospital.Web.csproj|c:\\users\\mustafa noman\\desktop\\hospitalmanagementsystem\\areas\\patient\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45B50357-1042-4512-881C-6F0B7404A5F6}|Hospital.Web.csproj|solutionrelative:areas\\patient\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B50357-1042-4512-881C-6F0B7404A5F6}|Hospital.Web.csproj|c:\\users\\mustafa noman\\desktop\\hospitalmanagementsystem\\areas\\doctor\\controllers\\doctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45B50357-1042-4512-881C-6F0B7404A5F6}|Hospital.Web.csproj|solutionrelative:areas\\doctor\\controllers\\doctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B50357-1042-4512-881C-6F0B7404A5F6}|Hospital.Web.csproj|c:\\users\\mustafa noman\\desktop\\hospitalmanagementsystem\\areas\\doctor\\views\\doctors\\addtiming.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{45B50357-1042-4512-881C-6F0B7404A5F6}|Hospital.Web.csproj|solutionrelative:areas\\doctor\\views\\doctors\\addtiming.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FACA2D71-AD4E-4463-AC10-531F589D4E91}|..\\Hospital.Services\\Hospital.Services.csproj|c:\\users\\mustafa noman\\desktop\\hospital.services\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4423531-6AD0-4EE7-830B-8F3F0F3DED1F}|..\\Hospital.ViewModels\\Hospital.ViewModels.csproj|c:\\users\\mustafa noman\\desktop\\hospital.viewmodels\\timingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12ECC821-4DE9-47FE-9DEB-A76DACA697C3}|..\\Hospital.Models\\Hospital.Models.csproj|c:\\users\\mustafa noman\\desktop\\hospital.models\\timing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FACA2D71-AD4E-4463-AC10-531F589D4E91}|..\\Hospital.Services\\Hospital.Services.csproj|c:\\users\\mustafa noman\\desktop\\hospital.services\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45B50357-1042-4512-881C-6F0B7404A5F6}|Hospital.Web.csproj|c:\\users\\mustafa noman\\desktop\\hospitalmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45B50357-1042-4512-881C-6F0B7404A5F6}|Hospital.Web.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FACA2D71-AD4E-4463-AC10-531F589D4E91}|..\\Hospital.Services\\Hospital.Services.csproj|c:\\users\\mustafa noman\\desktop\\hospital.services\\idoctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\HospitalManagementSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\HospitalManagementSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T23:37:55.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\HospitalManagementSystem\\Areas\\Patient\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Areas\\Patient\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\HospitalManagementSystem\\Areas\\Patient\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Areas\\Patient\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T23:37:51.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContactsController.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\HospitalManagementSystem\\Areas\\Admin\\Controllers\\ContactsController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\ContactsController.cs",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\HospitalManagementSystem\\Areas\\Admin\\Controllers\\ContactsController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\ContactsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T23:02:56.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddTiming.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\HospitalManagementSystem\\Areas\\Doctor\\Views\\Doctors\\AddTiming.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Doctor\\Views\\Doctors\\AddTiming.cshtml",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\HospitalManagementSystem\\Areas\\Doctor\\Views\\Doctors\\AddTiming.cshtml",
+              "RelativeToolTip": "Areas\\Doctor\\Views\\Doctors\\AddTiming.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T22:53:39.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DoctorsController.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\HospitalManagementSystem\\Areas\\Doctor\\Controllers\\DoctorsController.cs",
+              "RelativeDocumentMoniker": "Areas\\Doctor\\Controllers\\DoctorsController.cs",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\HospitalManagementSystem\\Areas\\Doctor\\Controllers\\DoctorsController.cs",
+              "RelativeToolTip": "Areas\\Doctor\\Controllers\\DoctorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T22:49:38.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ContactService.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\Hospital.Services\\ContactService.cs",
+              "RelativeDocumentMoniker": "..\\Hospital.Services\\ContactService.cs",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\Hospital.Services\\ContactService.cs",
+              "RelativeToolTip": "..\\Hospital.Services\\ContactService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAgwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T22:34:51.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\HospitalManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\HospitalManagementSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T22:32:20.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DoctorService.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\Hospital.Services\\DoctorService.cs",
+              "RelativeDocumentMoniker": "..\\Hospital.Services\\DoctorService.cs",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\Hospital.Services\\DoctorService.cs",
+              "RelativeToolTip": "..\\Hospital.Services\\DoctorService.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAhwFgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T22:30:19.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IDoctorService.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\Hospital.Services\\IDoctorService.cs",
+              "RelativeDocumentMoniker": "..\\Hospital.Services\\IDoctorService.cs",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\Hospital.Services\\IDoctorService.cs",
+              "RelativeToolTip": "..\\Hospital.Services\\IDoctorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T22:27:04.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TimingViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\Hospital.ViewModels\\TimingViewModel.cs",
+              "RelativeDocumentMoniker": "..\\Hospital.ViewModels\\TimingViewModel.cs",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\Hospital.ViewModels\\TimingViewModel.cs",
+              "RelativeToolTip": "..\\Hospital.ViewModels\\TimingViewModel.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwDUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T22:17:24.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Timing.cs",
+              "DocumentMoniker": "C:\\Users\\Mustafa Noman\\Desktop\\Hospital.Models\\Timing.cs",
+              "RelativeDocumentMoniker": "..\\Hospital.Models\\Timing.cs",
+              "ToolTip": "C:\\Users\\Mustafa Noman\\Desktop\\Hospital.Models\\Timing.cs",
+              "RelativeToolTip": "..\\Hospital.Models\\Timing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T22:16:23.73Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

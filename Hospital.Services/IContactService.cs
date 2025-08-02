@@ -1,0 +1,19 @@
+﻿using Hospital.Utilities;
+using Hospital.ViewModels;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Hospital.Services
+{
+    public interface IContactService
+    {
+        PagedResults<ContactViewModel> GetAll(int PageNumber, int PageSize);
+        ContactViewModel GetContactById(int ContactId);
+        void UpdateContact(ContactViewModel Contact);
+        void InsertContact(ContactViewModel Contact);
+        void DeleteContact(int ContactId);
+    }
+}
